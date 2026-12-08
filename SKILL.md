@@ -138,13 +138,14 @@ Draft messages that are polite, direct, and commercially clear. Confirm scope, d
 - `references/freelancer-profile.md`: user identity, positioning, target clients, rate and availability. Treat blanks as unknown.
 - `references/technical-skills.md`: technology and capability map.
 - `references/portfolio.md`: evidence-backed projects and links.
+- `references/github-account-review.md`: account-wide inventory, public/private visibility, documentation gaps, and curation recommendations.
 - `references/work-experience.md`: work history; never fill gaps with guesses.
 - `references/proposal-guidelines.md`: writing style and proposal rules.
 - `references/pricing-guidelines.md`: estimation and commercial rules.
 - `references/job-evaluation-rules.md`: scoring rubric.
 - Templates in `templates/` provide consistent output formats.
 
-Before writing a final proposal, check `freelancer-profile.md`, `technical-skills.md`, and `portfolio.md`. If they are still mostly placeholders, produce a draft with explicit placeholders and tell the user what evidence would strengthen it.
+Before writing a final proposal, check `freelancer-profile.md`, `technical-skills.md`, `portfolio.md`, and `github-account-review.md`. If they are still mostly placeholders, produce a draft with explicit placeholders and tell the user what evidence would strengthen it.
 
 ## Default tone
 
